@@ -1,1 +1,1 @@
-Welcome to the stardew-valley-mod-manager wiki!
+Welcome to the Stardew Valley Mod Manager Wiki!
